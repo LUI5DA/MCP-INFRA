@@ -11,7 +11,7 @@ The MCP service receives environmental sensor data (temperature, humidity, light
 | Resource                  | Purpose                                              |
 |---------------------------|------------------------------------------------------|
 | **VPC + Subnet + IGW**    | Enables network communication and internet access    |
-| **Security Group**        | Allows inbound traffic to port 8080                  |
+| **Security Group**        | Allows inbound traffic to port 8000                  |
 | **ECS Cluster**           | Manages container tasks                              |
 | **IAM Role**              | Grants Fargate permission to run containers          |
 | **ECS Task Definition**   | Describes how to run the MCP container               |
