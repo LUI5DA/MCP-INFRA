@@ -66,13 +66,13 @@ terraform apply
 
 After deployment:
 
-    Go to the ECS Console → mcp-cluster
+- Go to the ECS Console → mcp-cluster
 
-    Click the mcp-service → View the running task
+- Click the mcp-service → View the running task
 
-    Get the public IP from the ENI
+- Get the public IP from the ENI
 
-    Send a test request to the MCP:
+- Send a test request to the MCP:
 
 ```bash
 curl -X POST http://<PUBLIC_IP>:8080/evaluar \
@@ -82,15 +82,15 @@ curl -X POST http://<PUBLIC_IP>:8080/evaluar \
 
 📌 Notes
 
-    This project is Free Tier-compatible: it uses 0.25 vCPU and 0.5 GB RAM on Fargate.
+- This project is Free Tier-compatible: it uses 0.25 vCPU and 0.5 GB RAM on Fargate.
 
-    All logic for Firebase and Gemini integration is baked into the container.
+- All logic for Firebase and Gemini integration is baked into the container.
 
-    For production, consider using:
+- For production, consider using:
 
-        AWS Secrets Manager to externalize API keys
+    - AWS Secrets Manager to externalize API keys
 
-        CloudWatch Logs for container output
+    - CloudWatch Logs for container output
 
-        ALB or API Gateway for a stable URL endpoint
+    - ALB or API Gateway for a stable URL endpoint
 
